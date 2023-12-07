@@ -21,9 +21,9 @@
 
 ## ☕ 사용기술 및 개발환경
 
-### Development
+* Development
 
-![REACT](https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=black)
+  ![REACT](https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white)
 ![TYPESCRIPT](https://img.shields.io/badge/Typescript-3178C6?style=flat&logo=Typescript&logoColor=white)
 ![Panda CSS](https://img.shields.io/badge/PandaCSS-FCDC38?style=flat&logo=Panda&logoColor=white)
@@ -31,22 +31,22 @@
 ![Reactquery](https://img.shields.io/badge/reactquery-FF4154?style=flat&logo=reactquery&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-FFCA28?style=flat&logo=firebase&logoColor=white)
 
-### Config
+* Config
 
-![Pnpm](https://img.shields.io/badge/Pnpm-F69220?style=flat&logo=Pnpm&logoColor=white)
+  ![Pnpm](https://img.shields.io/badge/Pnpm-F69220?style=flat&logo=Pnpm&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=Vite&logoColor=white)
 
-### Environment
+* Environment
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-### Deployment
+* Deployment
 
-### Cowork Tools
+* Cowork Tools
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+  ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=Discord&logoColor=white)
 
 <br/>
