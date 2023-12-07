@@ -1,4 +1,3 @@
-d. PR 양식 => 1. PR 타입 2. 작업내용(완성 화면 + 한 줄 요약) 3. 관련 issue(close #12)  
 # 🛫 PR
 - PR template 작성
   - PR 타입
