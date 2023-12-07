@@ -1,9 +1,9 @@
 # 🔥 Issue
-- issue tamplate 작성
+- issue template 작성
   - 기능(페이지 내부 기능) + figma 와이어프레임(디자인) 이미지  
   - todo (== 커밋 단위)
 - Assignees, label, project 설정
-- Developmen > branch 생성 > 작업 > PR
+- Development > branch 생성 > 작업 > PR
 
 ## 🦧 Issue name
 - Prefix: 기능 분할 단위
