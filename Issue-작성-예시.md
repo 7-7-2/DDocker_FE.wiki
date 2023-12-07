@@ -1,7 +1,7 @@
 # 🔥 Issue
 - issue tamplate 작성
-  1. 기능(페이지 내부 기능) + figma 와이어프레임(디자인) 이미지  
-  2. todo (== 커밋 단위)
+  - 기능(페이지 내부 기능) + figma 와이어프레임(디자인) 이미지  
+  - todo (== 커밋 단위)
 - Assignees, label, project 설정
 - Developmen > branch 생성 > 작업 > PR
 
