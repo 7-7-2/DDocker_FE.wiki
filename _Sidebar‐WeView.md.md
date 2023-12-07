@@ -1,4 +1,4 @@
-<summary>☕️ Home Team 772</summary>
+☕️ Home Team 772
 
 <details>
 <summary>☕ Docs</summary>
