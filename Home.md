@@ -4,4 +4,5 @@
 - 
 ### Convention
 - [🌈 Commit Convention](https://github.com/7-7-2/772temp/wiki/Commit-Convention)
+- [🔌 Code Convention](https://github.com/7-7-2/772temp/wiki/Code-Convention)
 - [🕸️ Branch Convention](https://github.com/7-7-2/772temp/wiki/Branch-Convention)
