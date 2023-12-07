@@ -1,20 +1,13 @@
-☕️ Home Team 772
+# ☕️ Home Team 772
 
-<details>
-<summary>☕ Docs</summary>
-<div markdown="1">
+## ☕ Docs
+- **[[🗂️ Issue 작성 예시|Issue 작성 예시]]**
+- **[[🛫 PR 작성 예시|PR 작성 예시]]**
 
-- [[🗂️ Issue 작성 예시|Issue 작성 예시]]
-- [[🛫 PR 작성 예시|PR 작성 예시]]
 
-</div>
-</details>
 
-<details>
-<summary>☕ Convention</summary>
-<div markdown="1">
-
-- [[[🌈 Commit Convention|Commit Convention]]
-
-</div>
-</details>
+## ☕ Convention
+- **[[🌈 Commit Convention|Commit Convention]]**
+- **[[🔌 Code Convention|Code Convention]]**
+- **[[🐼 Style Convention|Style Convention]]**
+- **[[🕸️ Branch Convention|Branch Convention]]**
