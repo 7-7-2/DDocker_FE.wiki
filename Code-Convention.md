@@ -46,6 +46,9 @@
   - /index로 import
   - import - jsx 사이 공백
   - import React from 'react'의 경우 React.Fragment등 명시적으로 필요한 경우가 아니라면 삭제
+
+- export 규칙
+  - export default활용, 컴포넌트 마지막 라인에 작성
   
 - component 규칙
   - 함수 단위별 공백, return문 상단 공백
