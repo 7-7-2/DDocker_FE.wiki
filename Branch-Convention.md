@@ -4,6 +4,8 @@
 - Dev branch를 기준으로 새 브랜치 생성
 - Issue template에서 브랜치 생성 후 로컬에서 check-out후 사용
 
+++ 1차 배포 이후 default 브랜치 변경 > **작업 시 dev update 후 Dev branch 기준으로 새 브런치 생성 후 사용**
+
 ## Branch Naming
 - feat/{issue-number(기능 분할 단위)}-{page}
 - 브랜치명은 카멜 케이스로 작성
